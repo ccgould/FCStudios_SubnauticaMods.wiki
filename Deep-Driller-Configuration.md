@@ -2,6 +2,7 @@
 
 Customization of the deep driller is fairly easy, it requires little knowledge of JSON ([Json Help](https://www.json.org/json-en.html)) to add ores to a biome or change parameters in the deep driller. There are json editors online that can help you visualize the json file ex.([JsonEditorOnline](https://jsoneditoronline.org/)).
 ![enter image description here](https://i.postimg.cc/52mKg8vG/Deep-Driller.png)
+
 The Config.json file is located in the mod directory and is generated when the game has started. It will not be replaced if it is already created so if there is a new feature in the config we would ask you to delete the file and let the config rebuild.
 
 ![enter image description here](https://i.postimg.cc/dVFSG57r/config.png)
