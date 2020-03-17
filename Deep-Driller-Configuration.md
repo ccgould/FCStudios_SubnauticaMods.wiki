@@ -2,11 +2,10 @@
 
 Customization of the deep driller is fairly easy, it requires little knowledge of JSON ([Json Help](https://www.json.org/json-en.html)) to add ores to a biome or change parameters in the deep driller. There are json editors online that can help you visualize the json file ex.([JsonEditorOnline](https://jsoneditoronline.org/)).
 
-<img align="center" src="https://i.postimg.cc/52mKg8vG/Deep-Driller.png" alt="DeepDriller">
-
+![DeepDriller](https://i.postimg.cc/52mKg8vG/Deep-Driller.png)
 The Config.json file is located in the mod directory and is generated when the game has started. It will not be replaced if it is already created so if there is a new feature in the config we would ask you to delete the file and let the config rebuild.
 
-![enter image description here](https://i.postimg.cc/dVFSG57r/config.png)
+![DeepDriller Config preview](https://i.postimg.cc/dVFSG57r/config.png)
 
 There are a few parameters in the config some are explanatory.
 
@@ -18,13 +17,13 @@ There are a few parameters in the config some are explanatory.
 - Mk2OrePerDay: The amount of ores the deep driller will drill per day if the MK2 upgrade is installed.
 - Mk3OrePerDay: The amount of ores the deep driller will drill per day if the MK3 upgrade is installed.
 - AllowDamage: If set to true  the drill will damage overtime during operation (Also can be found in the menu).
-  ![enter image description here](https://i.postimg.cc/Ls6Cbh3s/Menu.png)
+  ![DeepDriller game menu option](https://i.postimg.cc/Ls6Cbh3s/Menu.png)
 
 
 - AdditionalBiomeOres: Allows you to add additional ores to the biome (This is a dictionary of string and list of techtype) if the ore is not in the allowed ores the drill won&#39;t show it as an option.
 
-![enter image description here](https://i.postimg.cc/m2C5cvrT/config-Close.png)
-![enter image description here](https://i.postimg.cc/3wSS57tF/Drill-Close.jpg)
+![Additional ores config close-up](https://i.postimg.cc/m2C5cvrT/config-Close.png)
+![Drill screen close-up](https://i.postimg.cc/3wSS57tF/Drill-Close.jpg)
 
 **Here is a list of the allowed TechTypes in the drill (Please use the techtype in the config):**
 
