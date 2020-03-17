@@ -1,4 +1,4 @@
-﻿# **ALTERRA DEEP DRILLER CONFIGURATION**
+﻿<div align="center"><h1>ALTERRA DEEP DRILLER CONFIGURATION</h1></div>
 
 Customization of the deep driller is fairly easy, it requires little knowledge of JSON ([Json Help](https://www.json.org/json-en.html)) to add ores to a biome or change parameters in the deep driller. There are json editors online that can help you visualize the json file ex.([JsonEditorOnline](https://jsoneditoronline.org/)).
 ![enter image description here](https://i.postimg.cc/52mKg8vG/Deep-Driller.png)
