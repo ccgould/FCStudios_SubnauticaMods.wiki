@@ -1,6 +1,5 @@
 ﻿<div align="center"><h1>ALTERRA HYDROPONIC HARVESTER USER MANUAL</h1></div>
 ﻿<div align="center"><b>ALTERRA HYDROPONIC HARVESTER USER MANUAL 1.2.0</b><div>
-
 Using the Alterra Hydroponic Harvester is very easy. But before we talk about using this wonderful device lets understand what it is!
 ![enter image description here](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
 
@@ -13,7 +12,7 @@ The Hydroponic Harvester is a harvester that creates the required environment fo
 
 
 | Large Hydroponic Harvester                                   | Medium Hydroponic Harvester                                  | Small Hydroponic Harvester                                   |
-| -------------- | ----- | ----- |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ![](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png) | ![](https://i.postimg.cc/J0bSYBCn/Medium-Hydroponic-Harvester.png) | ![](https://i.postimg.cc/Y2YcCTLH/Small-Hydroponic-Harvester.png) |
 
 
@@ -198,4 +197,3 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
 | MediumStorageLimit | The amount of storage the medium harvester has.              | 50      |
 | SmallStorageLimit  | The amount of storage the small harvester has.               | 25      |
 | GetsDirtyOverTime  | Toggles if the harvester will get dirty after the timer hits zero. (Property can be changed in the in-game menu). | true    |
-
