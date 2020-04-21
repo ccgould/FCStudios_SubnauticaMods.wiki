@@ -1,6 +1,7 @@
 ﻿<div align="center"><h1>ALTERRA HYDROPONIC HARVESTER USER MANUAL</h1></div>
 ﻿<div align="center"><b>ALTERRA HYDROPONIC HARVESTER USER MANUAL 1.2.0</b></div>
 Using the Alterra Hydroponic Harvester is very easy. But before we talk about using this wonderful device lets understand what it is!
+
 ![enter image description here](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
 
 The Hydroponic Harvester is a harvester that creates the required environment for the plants that is placed inside of it based off wither that plant is an aquamarine plant or a air breathe like you an me. If the plant need water to survive the harvester will fill itself with water and create bubbles to make sure there is enough oxygenated water available. If the plant is an air breathe sure enough it will drain all water and provide good old oxygen.
