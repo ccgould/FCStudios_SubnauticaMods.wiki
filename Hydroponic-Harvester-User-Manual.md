@@ -48,6 +48,7 @@ A Hydroponic Harvester creation is really based off how far along in the game yo
 | Small Hydroponic Harvester Kit  | SmallHydroHarv_Kit  |
 
  **Resources Required**
+
 Legend: L = Large | M = Medium | S = Small
 
 | Icon                                                         | Friendly Name       | TechType            | Amount                            |
