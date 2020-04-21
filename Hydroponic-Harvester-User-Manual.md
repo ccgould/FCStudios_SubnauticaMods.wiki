@@ -31,13 +31,13 @@ As you can see determining the amount of clones you need is down to the size of 
 
 # Creating a Hydroponic Harvester
 
-A Hydroponic Harvester creation is really based off how far along in the game you are. The harvester is built off of materials that can be found just buy having a seamoth and a sea glide so early game creation isn't impossible.
+A Hydroponic Harvester creation is really based off how far along in the game you are. The harvester is built off of materials that can be found just by having a seamoth and a sea glide so early game creation isn't impossible.
 
 
 
 ## Ingredients:
 
-  To make a Hydroponic Harvester you will need a kit depending on the size the the harvester the ingredient amount will change.
+  To make a Hydroponic Harvester you will need a kit depending on the size the harvester the ingredient amount will change.
 
 **Different Kits**:
 
@@ -48,6 +48,7 @@ A Hydroponic Harvester creation is really based off how far along in the game yo
 | Small Hydroponic Harvester Kit  | SmallHydroHarv_Kit  |
 
  **Resources Required**
+Legend: L = Large | M = Medium | S = Small
 
 | Icon                                                         | Friendly Name       | TechType            | Amount                            |
 | ------------------------------------------------------------ | ------------------- | ------------------- | --------------------------------- |
