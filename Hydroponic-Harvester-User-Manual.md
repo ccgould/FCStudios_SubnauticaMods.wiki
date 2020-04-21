@@ -1,4 +1,5 @@
-# ALTERRA HYDROPONIC HARVESTER USER MANUAL
+﻿<div align="center"><h1>ALTERRA HYDROPONIC HARVESTER USER MANUAL</h1></div>
+﻿<div align="center"><b>ALTERRA HYDROPONIC HARVESTER USER MANUAL 1.2.0</b><div>
 
 Using the Alterra Hydroponic Harvester is very easy. But before we talk about using this wonderful device lets understand what it is!
 ![enter image description here](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
