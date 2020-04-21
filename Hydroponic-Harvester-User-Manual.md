@@ -187,7 +187,8 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
     "SmallStorageLimit": 25,
     "GetsDirtyOverTime": true
   }
-}```
+}
+```
 
 | Property           | Description                                                  | Default |
 | ------------------ | ------------------------------------------------------------ | ------- |
