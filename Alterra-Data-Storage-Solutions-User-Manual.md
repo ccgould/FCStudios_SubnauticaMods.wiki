@@ -1,5 +1,5 @@
 ﻿<div align="center"><h1>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL</h1></div>
-﻿<div align="center"><b>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL 1.2.0</b></div>
+﻿<div align="center"><b>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL 1.0.0</b></div>
 ﻿<div align="center">Using the Alterra Data Storage Solutions isn't hard but I created this documentation just to fill in any gaps.</div>
 
 
@@ -85,7 +85,7 @@ If you add servers to a wall-mounted rack that servers base power usage is multi
 | Terminal C48                     | 0.1                      |
 | NetShelter C23 Wall Mounted Rack | 0.1                      |
 | NetShelter Antenna C66           | 0.1                      |
-| NetShelter Server 100            | 0.1                      |
+| NetShelter Server 100            | 0.05                     |
 | Server Format Station            | --                       |
 
  
@@ -329,7 +329,7 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
     "ScreenPowerUsage": 0.1,
     "ShowAllItems": false,
     "RackPowerUsage": 0.1,
-    "ServerPowerUsage": 0.1,
+    "ServerPowerUsage": 0.05,
     "PullFromDockedVehicles": false,
     "CheckVehiclesInterval": 2.0,
     "DockingBlackList": []
@@ -347,7 +347,7 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
 | ScreenPowerUsage       | The amount of power that  will be used each second.          | 0.1     |
 | ShowAllItems           | Some items are put into convenient categories for ease of use. If you want to see all of them anyway, set this to true. | false   |
 | RackPowerUsage         | The amount of power that  will be used each second.          | 0.1     |
-| ServerPowerUsage       | The amount of power that  will be used each second.          | 0.1     |
+| ServerPowerUsage       | The amount of power that  will be used each second.          | 0.05     |
 | PullFromDockedVehicles | Tells the mod if its ok to pull from vehicles when docked.   | false   |
 | CheckVehiclesInterval  | The time it takes to check for vehicles that are docked.     | 2.0     |
 | DockingBlackList       | Items to avoid pulling from the docked vehicles ***Note: Please DO NOT edit these values by hand unless you know what your doing**. | --      |
