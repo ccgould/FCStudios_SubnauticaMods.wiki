@@ -1,5 +1,5 @@
-﻿<div align="center"><h1>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL</h1></div>
-﻿<div align="center"><b>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL 1.0.0</b></div>
+<div align="center"><h1>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL</h1></div>
+﻿<div align="center"><b>ALTERRA DATA STORAGE SOLUTIONS USER MANUAL 1.1.0</b></div>
 ﻿<div align="center">Using the Alterra Data Storage Solutions isn't hard but I created this documentation just to fill in any gaps.</div>
 
 
@@ -108,7 +108,7 @@ The first page after the booting screen is your HOME page. This page shows all t
 
 # Base items page
 
-The Base items page shows all the items in that base's network. For example, if you click on the HOME base (which is your current base) you will see every item in the base servers. There is a convenient search field on the top of the page just in case you are one of those people that horde items (cough) me.
+The Base items page shows all the items in that base's network. For example, if you click on the HOME base (which is your current base) you will see every item in the base servers. There is a convenient search field on the top of the page just in case you are one of those people that horde items (cough me).
 
 
 
@@ -306,6 +306,14 @@ The system can be shut down intentionally and when power to the base is lost. To
 
 
 
+# Extract Multiplier
+
+We have made extracting items a bit faster in V1.1.0 by adding a multiplier on extracting items. if you use the CTRL + Left click combination on an item in the base items you can take more than one item at a time. This setting can be changed in the in-game mod menu tab.
+
+![](https://i.postimg.cc/s2BnF4vF/image.png)
+
+
+
 
 
 # Configuration File
@@ -332,6 +340,7 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
     "ServerPowerUsage": 0.05,
     "PullFromDockedVehicles": false,
     "CheckVehiclesInterval": 2.0,
+    "ExtractMultiplier": 0,
     "DockingBlackList": []
       }
     ]
@@ -350,4 +359,6 @@ The configuration of the Hydroponic Harvester is located in the mod directory it
 | ServerPowerUsage       | The amount of power that  will be used each second.          | 0.05     |
 | PullFromDockedVehicles | Tells the mod if its ok to pull from vehicles when docked.   | false   |
 | CheckVehiclesInterval  | The time it takes to check for vehicles that are docked.     | 2.0     |
+| ExtractMultiplier | Changes the extract multiplier when using the CTRL + Left click combination | 0 |
 | DockingBlackList       | Items to avoid pulling from the docked vehicles ***Note: Please DO NOT edit these values by hand unless you know what your doing**. | --      |
+
