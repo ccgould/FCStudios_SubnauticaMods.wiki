@@ -36,7 +36,7 @@ As you can see the system is easy to understand. You need a server to store item
 
 
 
-# Creating a Hydroponic Harvester
+# Creating a Data Storage Solutions
 
 Now, this is where your Alterra Corp. training has to kick in. All you need to make this wonderful system is the habitat builder and a few kits from Alterra and a server.
 
