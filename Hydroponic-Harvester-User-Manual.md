@@ -4,7 +4,7 @@ Using the Alterra Hydroponic Harvester is very easy. But before we can talk abou
 
 ![enter image description here](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
 
-The Hydroponic Harvester is a harvester that creates the required environment for the plants that are placed inside of it based off wither that plant is an aquamarine plant or an air breathe like you me. If the plant needs water to survive the harvester will fill itself with water and create bubbles to make sure there is enough oxygenated water available. If the plant is an air breathe sure enough it will drain all water and provide good old oxygen.
+The Hydroponic Harvester is a harvester that creates the required environment for the plants that are placed inside of it based off wither that plant is an aquamarine plant or an air breather like you and me. If the plant needs water to survive the harvester will fill itself with water and create bubbles to make sure there is enough oxygenated water available. If the plant is an air breathe sure enough it will drain all water and provide good old oxygen.
 
 
 
