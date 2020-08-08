@@ -1,10 +1,10 @@
-﻿<div align="center"><h1>ALTERRA HYDROPONIC HARVESTER USER MANUAL</h1></div>
+<div align="center"><h1>ALTERRA HYDROPONIC HARVESTER USER MANUAL</h1></div>
 ﻿<div align="center"><b>ALTERRA HYDROPONIC HARVESTER USER MANUAL 1.2.0</b></div>
 Using the Alterra Hydroponic Harvester is very easy. But before we can talk about using this wonderful device lets understand what it is!
 
-![enter image description here](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
+![](https://i.postimg.cc/Fs4MdG0J/Large-Hydroponic-Harvester.png)
 
-The Hydroponic Harvester is a harvester that creates the required environment for the plants that are placed inside of it based off wither that plant is an aquamarine plant or an air breather like you and me. If the plant needs water to survive the harvester will fill itself with water and create bubbles to make sure there is enough oxygenated water available. If the plant is an air breathe sure enough it will drain all water and provide good old oxygen.
+The Hydroponic Harvester is a harvester that creates the required environment for the plants that are placed inside of it based off whether that plant is an aquatic plant or an air breather like you and me. If the plant needs water to survive the harvester will fill itself with water and create bubbles to make sure there is enough oxygenated water available. If the plant is an air breather, it will drain all water and provide oxygen.
 
 
 
@@ -26,19 +26,18 @@ The Hydroponic Harvester comes in the 3 sizes **Large**, **Medium** and **Small*
 | Medium | 2               | 50                |
 | Small  | 1               | 25                |
 
-As you can see determining the number of clones you need is down to the size of the unit just need something to clone you up some [**Bulbo Tree Sample**](https://subnautica.fandom.com/wiki/Bulbo_Tree_Sample) why not use the **Small Hydroponic Harvester** and keep a steady flow.
+As you can see determining the number of clones you need is down to the size of the unit so if you just need something to clone you up some [**Bulbo Tree Sample**](https://subnautica.fandom.com/wiki/Bulbo_Tree_Sample) you can use the **Small Hydroponic Harvester** and keep a steady flow.
 
 
 
 # Creating a Hydroponic Harvester
 
-A Hydroponic Harvester creation is really based off how far along in the game you are. The harvester is built off of materials that can be found just by having a seamoth and a sea glide so early game creation isn't impossible.
-
+The harvester is built off of materials that can be found just by having a seamoth and a seaglide so early game creation isn't impossible.
 
 
 ## Ingredients:
 
-  To make a Hydroponic Harvester you will need a kit depending on the size the harvester the ingredient amount will change.
+  To make a Hydroponic Harvester you will need a kit, depending on the size of the harvester the ingredient amount will change.
 
 **Different Kits**:
 
@@ -80,7 +79,8 @@ Power usage of the Hydroponic Harvester doesn't change depending on the size but
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
 |                   **19 Units Per Second**                    |                    **6 Units Per Second**                    |                    **2 Units Per Second**                    |                    **1 Unit Per Second**                     |                    **0 Units Per Second**                    |
 
-With the Hydroponic Harvester, you have 5 power mods **MAX**,**HIGH**,**LOW**,**MIN**, and **OFF**  in the chart above you can see the power usage of each mode and also in the game at the bottom of the display screen
+With the Hydroponic Harvester, you have 5 power modes : **MAX**,**HIGH**,**LOW**,**MIN**, and **OFF**.
+In the chart above you can see the power usage of each mode, you can also see it in game at the bottom of the display screen.
 
 ![](https://i.postimg.cc/3w2BDPpM/2020-04-20-18-52-32.png)
 
@@ -90,7 +90,9 @@ Adjust this mode depending on your power production **NOTE** (The lower the powe
 
 # Environment of Harvester
 
-The Hydroponic Harvester has 2 environment states (Land | Air) depending on what you need to grow you must set the environment of the container to fit. this can be easily done by clicking the Mode button.
+The Hydroponic Harvester has 2 environment states (Land / Air).
+Depending on what you need to grow you must set the environment of the container to fit.
+This can be easily done by clicking the Mode button.
 
 |                             Land                             |                            Water                             |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
@@ -101,12 +103,10 @@ The Hydroponic Harvester has 2 environment states (Land | Air) depending on what
 
 # Adding DNA
 
-Adding DNA to the Hydroponic Harvester isn't hard to do all DNA samples can be crafted in the FCS Tech [FCS Tech Fabricator](https://www.nexusmods.com/subnautica/mods/313) and be inserted directly into the Hydroponic Harvester. Please be aware that is you use a sample and delete it from the harvester you will not get it back and will have to create a new one.
+Adding DNA to the Hydroponic Harvester is simple, all DNA samples can be crafted in the [FCS Tech Fabricator](https://www.nexusmods.com/subnautica/mods/313) and can be inserted directly into the Hydroponic Harvester.
+Please be aware that if you use a sample and delete it from the harvester you will not get it back and will have to create a new one.
 
 In the FCS Tech Fabricator you will see a Tab with an icon like this:
-
-
-
 <img src="https://i.postimg.cc/3xwLqK63/DNA.png" style="zoom:150%;" />
 
 In that tab you will see child tabs:
@@ -115,7 +115,7 @@ In that tab you will see child tabs:
 | --------------------------------------------------- | ------------------------------------------------------- | -------------------------------------------------- |
 | ![](https://i.postimg.cc/Cx6vT3Tk/eatable-Icon.png) | ![](https://i.postimg.cc/tJS6nHzz/Blue-Palm-FCSDNA.png) | ![](https://i.postimg.cc/3w4tKtY6/usable-Icon.png) |
 
-in each of these tabs, you will find the DNA that you can craft-based on the ingredient needed for that DNA sample. Once you have a DNA sample head over to the Hydroponic Harvester with the correct environment for that sample and drop it in the DNA Sample Receptacle.
+In each of these tabs, you will find the DNA that you can craft based on the ingredient needed for that DNA sample. Once you have a DNA sample head over to the Hydroponic Harvester with the correct environment for that sample and drop it in the DNA Sample Receptacle.
 
 <img src="https://i.postimg.cc/QC7nN0DS/HHI-0003-2020-04-20-00013.png" style="zoom:50%;" />
 
@@ -145,13 +145,14 @@ A picture showing color picker screen and outcome.
 
 # Cleaning the Hydroponic Harvester
 
-The hydroponic harvester needs to be cleaned after a certain amount of time (If the option for it is enabled for it to get dirty). Cleaning the harvester is as easy as crafting FloraKleen and dropping it in the correct container. FloraKleen can be crafting the FCS Tech Fabricator.
+The hydroponic harvester needs to be cleaned after a certain amount of time (If the option for it is enabled for it to get dirty).
+Cleaning the harvester is as easy as crafting FloraKleen and dropping it in the correct container. FloraKleen can be crafting the FCS Tech Fabricator.
 
 | Icon                                                         | Friendly Name | TechType   |
 | ------------------------------------------------------------ | ------------- | ---------- |
 | <img src="https://i.postimg.cc/L6JHDxnQ/screenshot174.png" style="zoom:50%;" /> | FloraKleen    | FloraKleen |
 
-To clean the Hydroponic Harvester just head over to the screen, click this button and drop it in its that simple. 
+To clean the Hydroponic Harvester just head over to the screen, click this button and drop it in. 
 
 <img src="https://i.postimg.cc/fT4rqn7P/HHI-0004-Layer-0.png" style="zoom:50%;" />
 
@@ -171,7 +172,7 @@ To clean the Hydroponic Harvester just head over to the screen, click this butto
 
 # Configuration File
 
-The configuration of the Hydroponic Harvester is located in the mod directory its a JSON file and can be configured in any text editor but we do ask that you understand the [JSON Structure](https://www.json.org/json-en.html) before editing this file.
+The configuration of the Hydroponic Harvester is located in the mod directory as a JSON file and can be configured in any text editor but we do ask that you understand the [JSON Structure](https://www.json.org/json-en.html) before editing this file.
 
 
 
