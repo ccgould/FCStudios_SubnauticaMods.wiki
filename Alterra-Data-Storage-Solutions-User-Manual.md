@@ -216,7 +216,7 @@ Attention... Attention we have a new base online! Connecting your base to the ne
 
 
 
-The cyclops conveniently have an antenna system attached so the system will utilize it for its good.
+The cyclops conveniently has an antenna system attached so the system will utilize it for its good.
 
 
 
