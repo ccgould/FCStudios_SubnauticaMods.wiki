@@ -46,6 +46,43 @@
 
 <h2>Color Picker</h2>
 
-<p>The Color Picker <img src=https://i.postimg.cc/QCkHPPHR/spray-can.png width="35" height="30"></img> is how you change the color of the AlterrGen</p>
+<p>The Color Picker <img src=https://i.postimg.cc/QCkHPPHR/spray-can.png width="35" height="30"></img> is how you change the color of the AlterrGen.</p>
 
 <p align="center"><img src="https://i.postimg.cc/dtm2bf9Z/2020-09-16-00003.jpg" width="800" height="400"></p>
+
+<h2>Power Information Display</h2>
+
+<p>The AlterraGen gives you a window into what the generator is doing. In the middle of the screen you will find the <b>POWER STATE</b>, <b>KW</b>, <b>BATTERY PERCENTAGE</b>, <b>BREAKER STATE</b> values. These value are defind here:</p>
+
+<table>
+<tr>
+    <th>Item</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Power State</td>
+    <td>Power State has two states <b>INACTIVE</b> (Generator not generating power.) and <b>ACTIVE (Generator generating power.)</b></td>
+</tr>
+<tr>
+    <td>Kw</td>
+    <td>The amount of power the generator has stored in its internal battery.</td>
+</tr>
+<tr>
+    <td>Battery Percentage</td>
+    <td>The percentage of power in the internal battery.</td>
+</tr>
+<tr>
+    <td>Breaker State</td>
+    <td>The breaker state is basically a color visual of the Power State <span style="color: #FF0000">RED</span> = Inactive <span style="color: #008000">GREEN</span>= Active</td>
+</tr>
+</table>
+
+<p align="center"><img src="https://i.postimg.cc/JnW9PncB/2020-09-16-00013.jpg" width="800" height="400"></p>
+
+<h1>Items Grid</h1>
+
+<p>Below the Battery Percentage you will see a pair of arrows with numbers to show the count. This is the Items Grid and it will show you all the items the generator is currently using to produce fuel.</p>
+
+<h1>Unit ID</h1>
+
+<p>With new mods and updates of the FCStudio mods you may see a unit ID. This id will be used to connect the AlterraGen to Data Storage Solutions so you can transfer items to the generator from you Data Storage Solutions System in your base.</p>
