@@ -8,7 +8,7 @@
 
 <h1>Introduction</h1>
 
-<p>In September 2020 we introduced the new optional property `NexusId` for mod.json, with which it is possible to establish a relationship between a mod and the associated Nexus mod page. This means that applications are conceivable in which the link to the corresponding Nexus Mod page is required. [QMod SAM](https://www.nexusmods.com/subnautica/mods/262) is an example. With this tool, the appropriate Nexus page can be called up via the context menu of a mod.</p>
+<p>In September 2020 we introduced the new optional property `NexusId` for mod.json, with which it is possible to establish a relationship between a mod and the associated Nexus mod page. This means that applications are conceivable in which the link to the corresponding Nexus Mod page is required. <a href="https://www.nexusmods.com/subnautica/mods/262">QMod SAM</a> is an example. With this tool, the appropriate Nexus page can be called up via the context menu of a mod.</p>
 
 <br>
 
