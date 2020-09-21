@@ -21,10 +21,10 @@
 
 <p align="left"><img src="https://i.postimg.cc/CMsvryhc/image.png"></p>
 
-<p><span style="color: blue">{game_id}</span> = Subnautica / BelowZero</p>
-<p><span style="color: blue">{nexus_id}</span> =  The last numeric part of a Nexus mod page URL.</p>
+<p>{game_id} = Subnautica / BelowZero</p>
+<p>{nexus_id} =  The last numeric part of a Nexus mod page URL.</p>
 
-<p>If the mod was only created for Subnautica, <code>Subnautica</code> must be defined as the value for <code>{game_id}</code>. If the mod was only created for Below Zero, <code>BelowZero</code> must be defined as the value for <code>{game_id}</code>. If the mod is suitable for both games and there are separate Nexus pages for both games, both <code>Subnautica</code> and <code>BelowZero</code> must be defined.</p>
+<p>If the mod was only created for Subnautica, then <code>Subnautica</code> must be defined as the key name at {game_id}. Accordingly, <code>BelowZero</code> must be defined as the key name for {game_id} if the mod was only created for Below Zero. If the mod was created for both games, then both keys must also be present, i.e. both <code>Subnautica</code> and <code>BelowZero</code>. Below are three examples that cover all scenarios.</p>
 
 <br>
 
