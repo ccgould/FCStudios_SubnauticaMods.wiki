@@ -76,14 +76,16 @@
 </ol>
 
 <h3>Settings Screen</h3>
-<p><img src="https://i.imgur.com/xovEVv1.png"></p>
+<p><img src="https://i.imgur.com/DfZGnXF.png"></p>
 
 <ol>
 <li>Drill Color Change Button. - Allows players to change the color of the drill.</li>
-<li>Item Filter Toggle Button & List. - This allows users to whitelist materials mined by the drill. Materials checked will be mined by the drill.</li>
+<li>Item Filter Toggle Button & List. - This allows users to whitelist materials mined by the drill. Materials checked in the item list will be mined by the drill. (See #7 in the image above.)</li>
 <li>Solar Panel Button. - Toggles the solar panels attached to the drill.</li>
 <li>Export Button. - Allows players to auto transfer items from the drill to the nearest Ex-Storage Depot</li>
 <li>Range Display Button. - This button shows the range at which the drill searches for an <a href="https://www.nexusmods.com/subnautica/mods/320">Ex-Storage Depot</a>. Range is configurable in the menu.</li>
+<li>Item Blacklist. - This allows users to blacklist materials mined by the drill. Materials checked will not be mined by the drill. When ENABLED, the filter is disabled and will mine all materials not ticked in the material list (See #7 in the image above.).</li>
+<li>Item List. - Material list used both by the whitelist and blacklist system.</li>
 </ol>
 
 <p align="center">Range configuration option in the menu. <img src="https://i.imgur.com/sUCh4g9.png"></p>
@@ -616,6 +618,10 @@
 <tr>
     <td>LimestoneChunk</td>
     <td>Limestone Outcrop</td>
+</tr>
+<tr>
+    <td>Sand_DD</td>
+    <td>Sand</td>
 </tr>
 <tr>
     <td>ShaleChunk</td>
